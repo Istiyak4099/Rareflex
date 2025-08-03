@@ -11,7 +11,7 @@ export default function Hero() {
               <h1 className="text-4xl font-bold tracking-tighter font-headline sm:text-5xl xl:text-6xl/none bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent">
                 Rareflex — AI-Powered Customer Assistant
               </h1>
-              <p className="max-w-[600px] text-muted-foreground md:text-xl">
+              <p className="max-w-[600px] text-muted-foreground md:text-xl mx-auto">
                 Automate your customer messaging, respond instantly on any platform, and handle digital tasks 24/7. Save time, delight customers, and grow your business with Rareflex.
               </p>
             </div>
