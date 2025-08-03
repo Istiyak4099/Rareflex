@@ -6,12 +6,12 @@ export default function About() {
       <div className="container px-4 md:px-6">
         <div className="grid items-center gap-6 lg:grid-cols-2 lg:gap-12">
            <Image
-            src="https://placehold.co/600x600.png"
+            src="https://placehold.co/600x601.png"
             width="600"
-            height="600"
+            height="601"
             alt="Diverse team collaborating in a modern office"
             className="mx-auto aspect-square overflow-hidden rounded-xl object-cover object-center sm:w-full"
-            data-ai-hint="team business collaboration"
+            data-ai-hint="team business"
           />
           <div className="space-y-4">
             <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm text-secondary-foreground">About Us</div>

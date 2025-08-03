@@ -26,9 +26,9 @@ export default function Hero() {
             </div>
           </div>
           <Image
-            src="https://placehold.co/600x400.png"
+            src="https://placehold.co/600x401.png"
             width={600}
-            height={400}
+            height={401}
             alt="AI assistant interacting with users on a screen"
             className="mx-auto aspect-video overflow-hidden rounded-xl object-cover sm:w-full lg:order-last"
             data-ai-hint="abstract technology"
