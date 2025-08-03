@@ -26,7 +26,7 @@ export default function Hero() {
             </div>
           </div>
           <Image
-            src="https://placehold.co/600x400.png"
+            src="https://storage.googleapis.com/aai-web-samples/app-prototyping/rareflex-hero.png"
             width={600}
             height={400}
             alt="AI assistant interacting with users on a screen"
