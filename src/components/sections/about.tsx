@@ -9,7 +9,7 @@ export default function About() {
             src="https://placehold.co/600x600.png"
             width="600"
             height="600"
-            alt="About Rareflex"
+            alt="Diverse team collaborating in a modern office"
             className="mx-auto aspect-square overflow-hidden rounded-xl object-cover object-center sm:w-full"
             data-ai-hint="team business collaboration"
           />

@@ -29,7 +29,7 @@ export default function Hero() {
             src="https://placehold.co/600x400.png"
             width={600}
             height={400}
-            alt="Hero"
+            alt="AI assistant interacting with users on a screen"
             className="mx-auto aspect-video overflow-hidden rounded-xl object-cover sm:w-full lg:order-last"
             data-ai-hint="abstract technology"
           />
